@@ -10,7 +10,20 @@ module's guide was used only to understand what the controls do.
 The module ends in a granular effect (Clouds with Parasites firmware). That is not rebuilt here: put **Monas Granum HD**
 after this plugin in an Audio FX slot.
 
-Status: **version 0.1.0 built; waiting for its test in Logic.**
+Status: **version 0.1.0 finished: tested in Logic on both Macs and working (2026-12-30).**
+
+Tested by Bryn on the M4 Mac mini (macOS Tahoe, Logic Pro 11.2.2) and the Intel Mac (macOS 12.7.8, Logic Pro 10.7.8):
+
+| Test | Result on both Macs |
+|---|---|
+| Loads and drones straight away, with Logic stopped, at a comfortable level | yes |
+| All 16 equations, A0, A1, A2, Sample Rate, Cut and Resonance | no clicks or artifacts |
+| All 16 presets | all sound good, no issues |
+| Sounds on Playing | stops with Logic |
+| Keys on | the pitch follows the notes |
+| The same 10 seconds bounced twice | the two sound the same |
+| Saved, closed and reopened, with an empty region on the track | drones again with the same settings |
+| Dropouts at Quality 4x (asked for the Intel Mac) | none heard |
 
 ## What to expect in Logic
 
@@ -142,7 +155,7 @@ AU). `INSTALL.txt` in the package has the manual steps too.
 
 ## Plan
 
-1. **Milestone 1 (0.1.0)**: everything above. No further milestone is planned.
+1. **Milestone 1 (0.1.0)**: everything above. **Finished** (tested 2026-12-30). No further milestone is planned.
 
 ## Later (ideas, not built unless asked)
 

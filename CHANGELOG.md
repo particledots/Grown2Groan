@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.1.0 — milestone 1 (waiting for its test in Logic)
+## 0.1.0 — milestone 1 (finished, 2026-12-30)
+
+Tested in Logic on the M4 Mac mini and the Intel Mac: everything on the test list works on both. It drones at once, no clicks
+or artifacts from the knobs or the equation buttons, all presets sound good, Playing stops with Logic, Keys sets the pitch,
+repeated bounces sound the same, a reopened project comes back with its settings, and no dropouts were heard at 4x. The
+tested build is commit 6e796d8; no code has changed since.
 
 - Drone oscillator with 16 bytebeat equations (4 from O_C, repaired; 12 original), A0, A1, A2 and Sample Rate; Up and Down
   buttons and four binary lamps.
