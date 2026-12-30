@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Parameters zoom="3" preset="9" pluginVersion="0.1.0">
+  <PARAM id="a0" value="195.0"/>
+  <PARAM id="a1" value="105.0"/>
+  <PARAM id="a2" value="245.0"/>
+  <PARAM id="cut" value="2453.47705078125"/>
+  <PARAM id="cvAmount" value="0.5831298828125"/>
+  <PARAM id="cvFrom" value="1.0"/>
+  <PARAM id="equation" value="3.0"/>
+  <PARAM id="fade" value="0.9444943070411682"/>
+  <PARAM id="filterInput" value="2.0"/>
+  <PARAM id="glide" value="0.6229596734046936"/>
+  <PARAM id="keys" value="0.0"/>
+  <PARAM id="lfoRate" value="1.185996294021606"/>
+  <PARAM id="lfoShape" value="1.0"/>
+  <PARAM id="listenTo" value="2.0"/>
+  <PARAM id="mod1" value="0.01971278712153435"/>
+  <PARAM id="mod2" value="0.2437143325805664"/>
+  <PARAM id="mod2From" value="6.0"/>
+  <PARAM id="noiseLevel" value="0.08889902383089066"/>
+  <PARAM id="oscLevel" value="0.9628692269325256"/>
+  <PARAM id="quality" value="1.0"/>
+  <PARAM id="resonance" value="0.4792898595333099"/>
+  <PARAM id="restartOnPlay" value="0.0"/>
+  <PARAM id="sampleRate" value="28570.369140625"/>
+  <PARAM id="sideGain" value="6.969110488891602"/>
+  <PARAM id="sounds" value="1.0"/>
+  <PARAM id="volume" value="0.7614642977714539"/>
+</Parameters>

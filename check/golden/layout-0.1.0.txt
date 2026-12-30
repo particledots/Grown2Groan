@@ -1,0 +1,26 @@
+0 equation v1 | Equation | range 0.0000..15.0000 step 1.0000 skew 1.0000 | default 7.0000 | choices 1 Hope;2 Love;3 Life;4 Tichy;5 Slab;6 Swarm;7 Choir;8 Engine;9 Throat;10 Gears;11 Drift;12 Ladder;13 Signal;14 Whistlers;15 Glass;16 Rust
+1 a0 v1 | A0 | range 0.0000..255.0000 step 1.0000 skew 1.0000 | default 47.0000
+2 a1 v1 | A1 | range 0.0000..255.0000 step 1.0000 skew 1.0000 | default 97.0000
+3 a2 v1 | A2 | range 0.0000..255.0000 step 1.0000 skew 1.0000 | default 86.0000
+4 sampleRate v1 | Sample Rate | range 250.0000..32000.0000 step 0.0000 skew 1.0000 | default 14000.0
+5 oscLevel v1 | Osc Level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+6 noiseLevel v1 | Noise Level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+7 cut v1 | Cut | range 20.0000..18000.0000 step 0.0000 skew 1.0000 | default 1200.0
+8 resonance v1 | Resonance | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.6200
+9 mod1 v1 | Mod 1 | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.3500
+10 mod2From v1 | Mod 2 From | range 0.0000..6.0000 step 1.0000 skew 1.0000 | default 1.0000 | choices Off;Mod wheel;Keys;Drift;Oscillator;Noise;Side chain
+11 mod2 v1 | Mod 2 | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+12 cvFrom v1 | CV In From | range 0.0000..5.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;LFO;Mod wheel;Drift;Noise;Side chain
+13 cvAmount v1 | CV In Amount | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+14 filterInput v1 | Filter Input | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Mix;Both;Side
+15 sideGain v1 | Side Chain Gain | range 0.0000..24.0000 step 0.0000 skew 1.0000 | default 0.0000
+16 lfoRate v1 | LFO Rate | range 0.0200..30.0000 step 0.0000 skew 1.0000 | default 0.2000
+17 lfoShape v1 | LFO Shape | range 0.0000..7.0000 step 1.0000 skew 1.0000 | default 4.0000 | choices Ramp up;Ramp down;Square;Triangle;Sine;Sweep;Random levels;Random slopes
+18 listenTo v1 | Listen To | range 0.0000..3.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Filter;Mix;Osc;Noise
+19 volume v1 | Volume | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.7079
+20 sounds v1 | Sounds | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Always;Playing;Note held
+21 fade v1 | Fade | range 0.0050..20.0000 step 0.0000 skew 1.0000 | default 0.0500
+22 keys v1 | Keys | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+23 glide v1 | Glide | range 0.0000..2.0000 step 0.0000 skew 0.3333 | default 0.0000
+24 restartOnPlay v1 | Restart on Play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+25 quality v1 | Quality | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 1.0000 | choices 2x;4x;8x
